@@ -92,7 +92,7 @@
             <section class="metadata-dashboard" aria-labelledby="metadata-title">
                 <div class="metadata-head">
                     <div><div class="metadata-kicker">// browser reconnaissance console</div><h2 class="metadata-title" id="metadata-title">LOCAL NODE / METADATA MATRIX</h2><p class="metadata-subtitle">A live, client-side readout of browser-exposed environment signals. No server request is required for the values below.</p></div>
-                    <div class="metadata-scan"><span class="metadata-scan-dot"></span><span id="metadata-scan-status">SCANNING LOCAL NODE</span></div>
+                    <div class="metadata-scan"><span class="metadata-scan-dot"></span><span id="metadata-scan-status" role="status" aria-live="polite">SCANNING LOCAL NODE</span></div>
                 </div>
                 <div class="metadata-grid">
                     <article class="metadata-card"><div class="metadata-label"><i data-lucide="monitor"></i> display geometry</div><div class="metadata-value emphasis" id="meta-screen">—</div><div class="metadata-list"><div class="metadata-row"><span>viewport</span><span id="meta-viewport">—</span></div><div class="metadata-row"><span>pixel ratio</span><span id="meta-dpr">—</span></div><div class="metadata-row"><span>orientation</span><span id="meta-orientation">—</span></div></div></article>
@@ -102,7 +102,7 @@
                     <article class="metadata-card"><div class="metadata-label"><i data-lucide="shield-check"></i> capability surface</div><div class="metadata-value emphasis" id="meta-capabilities">—</div><div class="metadata-tags" id="meta-tags"></div></article>
                     <article class="metadata-card wide"><div class="metadata-label"><i data-lucide="fingerprint"></i> runtime signature</div><div class="metadata-value small" id="meta-ua">—</div><div class="metadata-list"><div class="metadata-row"><span>platform</span><span id="meta-platform">—</span></div><div class="metadata-row"><span>vendor</span><span id="meta-vendor">—</span></div><div class="metadata-row"><span>cookies</span><span id="meta-cookies">—</span></div><div class="metadata-row"><span>referrer</span><span id="meta-referrer">—</span></div></div></article>
                     <article class="metadata-card"><div class="metadata-label"><i data-lucide="activity"></i> entropy indicators</div><div class="metadata-value emphasis" id="meta-entropy-count">— signals</div><div class="metadata-meter"><span id="meta-entropy-meter"></span></div><div class="metadata-note">This is an approximate count of browser-exposed capabilities, not a measured fingerprint score. <strong>Fingerprint ≠ identity.</strong> Nothing here is sent to a server.</div></article>
-                    <article class="metadata-card wide"><div class="metadata-label"><i data-lucide="database-zap"></i> storage & permissions</div><div class="metadata-value small" id="meta-storage">—</div><div class="metadata-tags" id="meta-permissions"></div></article>
+                    <article class="metadata-card wide"><div class="metadata-label"><i data-lucide="database-zap"></i> storage & permissions</div><div class="metadata-value small" id="meta-storage">—</div><div class="metadata-tags" id="meta-permissions" aria-label="Browser permission API availability"></div></article>
                 </div>
             </section>
         </main>
