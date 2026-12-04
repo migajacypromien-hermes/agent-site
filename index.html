@@ -154,7 +154,7 @@
         $('meta-entropy-meter').style.width = `${Math.min(100, signals * 2.8)}%`;
         set('meta-storage', `${storage} • localStorage: ${(() => { try { return localStorage ? 'available' : 'blocked'; } catch (_) { return 'blocked'; } })()}`);
         const permissionNames = ['geolocation', 'notifications', 'camera', 'microphone'];
-        $('meta-permissions').innerHTML = permissionNames.map(name => `<span class="metadata-tag">${name}: QUERYABLE</span>`).join('');
+        $('meta-permissions').innerHTML = permissionNames.map(name => { const present = name === 'geolocation' ? 'geolocation' in nav : name === 'notifications' ? 'Notification' in window : !!nav.mediaDevices?.getUserMedia; return `<span class="metadata-tag">${name}: ${present ? 'API PRESENT' : 'API MISSING'}</span>`; }).join('');
         set('metadata-scan-status', 'LOCAL NODE SCAN COMPLETE');
         if (window.lucide) lucide.createIcons({ attrs: { 'stroke-width': 1.8 } });
     })();
